@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block title %}{{ product.title }} - Mini Store{% endblock %}
+{% block content %}
+  <h2>{{ product.title }}</h2>
+  <p class="price">₹{{ product.price }}</p>
+  <p>{{ product.desc }}</p>
+  <form action="/add-to-cart" method="post" class="center">
+    <input type="hidden" name="product_id" value="{{ product._id }}">
+    <input type="number" name="qty" value="1" min="1" class="qty-input">
+    <button type="submit" class="btn">Add to cart</button>
+  </form>
+{% endblock %}

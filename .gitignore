@@ -1,0 +1,8 @@
+bash
+Copy
+Edit
+venv/
+__pycache__/
+*.pyc
+.env
+static/qr/
